@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://ca2bto62qiuer"]
+
+[ext_resource type="Script" uid="uid://c11hinfat8ghv" path="res://Scripts/MainController.cs" id="1_wtcfe"]
+[ext_resource type="Script" uid="uid://d3ofwdit7k6vk" path="res://Scripts/ButtonManager.gd" id="3_0hol4"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_wtcfe")
+
+[node name="TextureContainer" type="TextureRect" parent="."]
+offset_right = 1281.0
+offset_bottom = 720.0
+
+[node name="ButtonManager" type="Node2D" parent="."]
+script = ExtResource("3_0hol4")
